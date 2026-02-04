@@ -1,0 +1,24 @@
+.topbar {
+  height: 56px;
+  background: #111;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  border-bottom: 1px solid #1f2937;
+}
+
+.model {
+  font-weight: 500;
+}
+
+.icon {
+  margin-left: 14px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.icon:hover {
+  opacity: 1;
+}
